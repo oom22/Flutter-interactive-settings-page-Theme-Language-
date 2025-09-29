@@ -1,0 +1,52 @@
+{
+  "app.title": "تطبيقي",
+
+  "common.ok": "موافق",
+  "common.cancel": "إلغاء",
+  "common.save": "حفظ",
+  "common.search": "بحث",
+  "common.yes": "نعم",
+  "common.no": "لا",
+  "common.next": "التالي",
+  "common.back": "رجوع",
+
+  "lang.en": "الإنجليزية",
+  "lang.ar": "العربية",
+  "lang.select": "اختر اللغة",
+
+  "login_title": "تسجيل الدخول",
+  "auth.login_title": "تسجيل الدخول",
+  "auth.email": "البريد الإلكتروني",
+  "auth.password": "كلمة المرور",
+  "auth.sign_in": "تسجيل الدخول",
+  "auth.sign_up": "إنشاء حساب",
+  "auth.forgot_password": "هل نسيت كلمة المرور؟",
+
+  "settings.title": "الإعدادات",
+  "settings.profile": "الملف الشخصي",
+  "settings.phone": "الهاتف",
+  "settings.dark_mode": "الوضع الداكن",
+  "settings.dark_mode_desc": "استخدام سمة داكنة",
+  "settings.light_mode": "الوضع الفاتح",
+  "settings.light_mode_desc": "استخدام سمة فاتحة",
+  "settings.theme.system": "استخدام سمة النظام",
+  "settings.notifications": "الإشعارات",
+  "settings.privacy": "الخصوصية",
+  "settings.security": "الأمان",
+  "settings.main": "الرئيسية",
+  "settings.appearance": "المظهر",
+  "settings.language": "اللغة",
+  "settings.language_desc": "لغة التطبيق",
+  "settings.ask_question": "اسأل سؤالاً",
+  "settings.faq": "الأسئلة الشائعة",
+  "settings.about": "حول",
+  "settings.logout": "تسجيل الخروج",
+  "settings.confirm_logout_title": "تسجيل الخروج؟",
+  "settings.confirm_logout_msg": "هل أنت متأكد أنك تريد تسجيل الخروج؟",
+
+  "home.title": "الرئيسية",
+  "home.greeting": "مرحباً، {name}!",
+
+  "errors.required": "هذا الحقل مطلوب",
+  "errors.email": "أدخل بريدًا إلكترونيًا صالحًا"
+}

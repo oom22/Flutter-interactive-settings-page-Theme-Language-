@@ -1,0 +1,29 @@
+name: settings_page
+description: "A new Flutter project."
+publish_to: 'none'
+version: 0.1.0
+
+environment:
+  sdk: '>=3.7.0 <4.0.0'   # use a range
+
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_localizations:   # optional but recommended with i18n
+    sdk: flutter
+  cupertino_icons: ^1.0.0
+  shared_preferences: ^2.5.3
+  adaptive_theme: ^3.7.1+2   # remove if unused
+  language_picker: ^0.4.5
+  easy_localization: ^3.0.8
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^5.0.0
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/icons/
+    - assets/translations/
